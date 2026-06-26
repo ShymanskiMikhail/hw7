@@ -2,7 +2,7 @@ function generateUserPayload(name: string, age: number, isPremium: boolean): str
   return `User: ${name}, Age: ${age}, Premium: ${isPremium}`;
 }
 
-console.log('=== Задача 1 ===');
+console.log('Задача 1');
 console.log(generateUserPayload('Alice', 30, true));
 
 interface UserData {
